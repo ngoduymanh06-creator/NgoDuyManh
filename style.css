@@ -1,0 +1,336 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f3f3f3;
+}
+
+/* ================= HEADER ================= */
+
+.navbar{
+    background:#012b3b;
+}
+
+.navbar-brand img{
+    height:55px;
+}
+
+.navbar-nav .nav-link{
+    color:#8bc34a !important;
+    font-weight:600;
+    padding:20px 18px !important;
+}
+
+.navbar-nav .nav-link:hover{
+    background:#8bc34a;
+    color:white !important;
+}
+
+.active-link{
+    background:#8bc34a;
+    color:white !important;
+}
+
+/* ================= HERO ================= */
+
+.hero img{
+    width:100%;
+    height:520px;
+    object-fit:cover;
+}
+.cta{
+    position: relative;
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.cta img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cta h2{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    color: #000;
+    font-size: 60px;
+    font-weight: bold;
+    margin: 0;
+}
+/* ================= FEATURES ================= */
+
+.features{
+    padding:40px 0;
+}
+
+.feature-card{
+    background:white;
+}
+
+.card-top{
+    height:170px;
+    padding:25px;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+}
+
+.dark{
+    background:#012b3b;
+}
+
+.light{
+    background:#dcdcdc;
+}
+
+.number{
+    position:absolute;
+    top:20px;
+    right:20px;
+    font-size:55px;
+    color:white;
+    font-weight:bold;
+}
+
+.feature-title{
+    color:#8bc34a;
+    font-size:22px;
+    font-weight:bold;
+    line-height:1.2;
+}
+
+.feature-body{
+    padding:25px;
+}
+
+.feature-body p{
+    color:#777;
+    line-height:1.8;
+}
+
+.btn-green{
+    background:#8bc34a;
+    color:white;
+    border:none;
+    width:100%;
+    padding:12px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-green:hover{
+    background:#6f9f32;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:url('pasta-bg.jpg') center/cover no-repeat;
+    height:220px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.cta h2{
+    font-size:55px;
+    color:black;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#012b3b;
+    color:white;
+}
+
+.footer-content{
+    padding:70px 0;
+}
+
+.footer-title{
+    font-size:36px;
+    margin-bottom:30px;
+    font-weight:bold;
+}
+
+.footer-text{
+    color:#9a9a9a;
+    line-height:2;
+}
+
+.footer-links li{
+    list-style:none;
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+    color:#9a9a9a;
+}
+
+.footer-links{
+    padding-left:0;
+}
+
+.copyright{
+    background:#8bc34a;
+    text-align:center;
+    padding:22px;
+    font-weight:bold;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+    .hero img{
+        height:350px;
+    }
+
+    .cta h2{
+        font-size:32px;
+        text-align:center;
+    }
+
+    .footer-title{
+        margin-top:30px;
+        font-size:30px;
+    }
+
+    .card-top{
+        height:120px;
+    }
+
+    .number{
+        font-size:40px;
+    }
+    /* --- Tối ưu hiển thị Mobile --- */
+
+/* 1. Căn chỉnh Header & Logo */
+.navbar-brand img {
+    max-height: 45px;
+    width: auto;
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 4px 8px;
+}
+
+/* 2. Cấu trúc Card theo ảnh mẫu */
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+/* Màu tối (01 và 03) */
+.card-top.dark {
+    background-color: #041e2b;
+}
+.card-top.dark .feature-title {
+    color: #8db543; /* Chữ xanh trên nền tối */
+}
+.card-top.dark .number {
+    color: #ffffff;
+    font-size: 2.5rem;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+/* Màu sáng (02 và 04) */
+.card-top.light {
+    background-color: #eeeeee;
+}
+.card-top.light .feature-title {
+    color: #8db543; 
+}
+.card-top.light .number {
+    color: #cccccc;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* 3. Phần chữ và nút bấm */
+.feature-body {
+    padding: 30px 20px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.feature-body p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.btn-green {
+    background-color: #8db543;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block; /* Để nút không bị dài hết cỡ nếu muốn giống mẫu */
+}
+
+/* 4. Hình ảnh Pasta giữa trang (CTA) */
+.cta {
+    position: relative;
+    overflow: hidden;
+}
+
+.cta h2 {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.5); /* Tạo lớp phủ mờ để chữ rõ hơn */
+    padding: 20px 0;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* 5. Footer Mobile */
+footer {
+    text-align: left;
+    padding: 40px 20px 0 20px;
+}
+
+.footer-title {
+    color: #ffffff;
+    text-transform: none;
+    font-size: 1.4rem;
+    margin-top: 30px;
+    border-bottom: 1px solid #1a3544;
+    padding-bottom: 10px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    padding: 12px 0;
+    border-bottom: 1px solid #1a3544;
+    color: #99abb5;
+}
+
+.copyright {
+    background-color: #8db543;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    margin: 0 -20px; /* Tràn viền lề footer */
+}
+}
